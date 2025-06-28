@@ -11,7 +11,7 @@
 
 ### [[Type Subsystem]]
 
-#### [Type Class Diagram](https://github.com/modelint/elevator/blob/main/elevator-management/class-diagram/ev-cd.pdf)
+#### [Type Class Diagram](https://github.com/modelint/types/blob/main/model/type.pdf)
 
 #### Classes
 + [[Accessible Shaft Level]]
