@@ -4,4 +4,11 @@ We call these Base Types. You might also use the term system types to mean the s
 
 So the foundation of our type system us built on pre-existing Base Types.
 
-We know they are pre-existing since each Base Type corresponds to some implementation type on a given Platform.
+We know they are pre-existing since each Base Type corresponds to some implementation type on a given Platform.### Identifiers
+
+### Identifiers
+1. Name
+
+### Attributes
+
+No non-referential attributes.
