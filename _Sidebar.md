@@ -14,20 +14,17 @@
 #### [Type Class Diagram](https://github.com/modelint/types/blob/main/model/type.pdf)
 
 #### Classes
-+ [[Accessible Shaft Level]]
-+ [[Bank]]
-+ [[Bank Level]]
-+ [[Bottom Bank Level]]
-+ [[Building]]
-+ [[Cabin]]
-+ [[Door]]
-+ [[Floor]]
-+ [[Floor Service]]
-+ [[Middle Bank Level]]
-+ [[Shaft]]
-+ [[Shaft Level]]
-+ [[Top Bank Level]]
-+ [[Transfer]]
++ [[Parameter]]
++ [[Platform]]
++ [[Implementation]]
++ [[Component]]
++ [[Type]]
++ [[Base Type]]
++ [[User Type]]
++ [[Inheritance]]
++ [[Operator]]
++ [[Operator Exclusion]]
+
 
 #### [Methods](https://github.com/modelint/elevator/tree/main/elevator-management/class-methods)
 
@@ -38,12 +35,9 @@
 + [[R4]]
 + [[R5]]
 + [[R6]]
-+ [[R28]]
-+ [[R29]]
-+ [[R38]]
-+ [[R43]]
-+ [[R49]]
-+ [[R53]]
++ [[R7]]
++ [[R8]]
++ [[R10]]
 
 ---
 
