@@ -1,4 +1,4 @@
-Inheritance, in this context, is defined as a User Type built on top of some other Base or User Type.
+Inheritance defines a new User Type built on top of some other Base or User Type.
 
 For example, a `Shaft ID` User Type can be built on top of an unconstrained Base Type of `String`.
 
