@@ -11,6 +11,8 @@ The use of a Component seems like an extra step here, but when we try to specify
 
 See the [[Component]] description for more about that.
 
+Inheritance constrains more than just the set of assignable values. It may also exclude, override, and add operators on the new User Type.
+
 ### Identifiers
 1. User type
 
