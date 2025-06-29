@@ -14,16 +14,25 @@
 #### [Type Class Diagram](https://github.com/modelint/types/blob/main/model/type.pdf)
 
 #### Classes
-+ [[Base Type]]
++ [[Symbol]]
++ [[Type Generator Expression]]
++ [[Symbol Set]]
++ [[Rule]]
++ [[String Constraint]]
++ [[Integer Range]]
++ [[Rational Range]]
 + [[Component]]
++ [[Component Type]]
++ [[Parameter]]
++ [[Platform]]
 + [[Implementation]]
++ [[Type]]
++ [[Base Type]]
++ [[User Type]]
 + [[Inheritance]]
 + [[Operator]]
 + [[Operator Exclusion]]
-+ [[Platform]]
-+ [[Parameter]]
-+ [[Type]]
-+ [[User Type]]
+
 
 #### [Methods](https://github.com/modelint/elevator/tree/main/elevator-management/class-methods)
 
