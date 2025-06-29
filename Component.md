@@ -2,10 +2,10 @@ A User Type can have an arbitrarily complex internal structure.
 
 For example, The `Line Segment` User Type consists of two internal components:
 
-  Line Segment
+    Line Segment
 
-    Point A :: Point
-    Point B :: Point
+      Point A :: Point
+      Point B :: Point
 
 Each of these two Components has a name and an associated Type defining what values can be assigned.
 
