@@ -11,12 +11,13 @@ Each of these two Components has a name and an associated Type defining what val
 
 We could also define the Point User Type with two more components
 
+    Point
 
+      x :: Rat(0,100)
+      y :: Rat(0,100)
 
-  In this current version of the 
-Types domain, we'll settle for a basic hierarchical decomposition. Thus a User Type can specify multiple internal
+Here we define `Point` as having `x` and `y` Components each constrained to be a range from 0..100 inclusive.
 
-For now, we define a User Type in terms of one or more Components, each of which is a placeholder for a value of some Type.
 
 ### Identifiers
 1. Name + Container
