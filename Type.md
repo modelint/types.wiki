@@ -6,10 +6,10 @@ We can define a User Type based on Nominal like this:
 
 Lane ID
 
-    Nominal(L)
+    Nominal(Prefix: L)
 
 Nominal
-    ID :: Integer(1,max)
+    ID :: Integer(From: 1)
 
 
 Here we see that the Nominal 
