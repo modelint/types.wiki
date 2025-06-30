@@ -22,4 +22,4 @@ Here we see that the Nominal
 
 #### Name
 
-**Type:** Property Name -> String("[a-z][a-z]{0,24}")
+**Type:** Property Name -> Name LA25
