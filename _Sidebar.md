@@ -26,6 +26,7 @@
 + [[Operator Exclusion]]
 + [[Parameter]]
 + [[Platform]]
++ [[Property]]
 + [[Rational Range]]
 + [[Regular Expression]]
 + [[Symbol]]
