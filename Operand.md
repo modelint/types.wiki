@@ -15,3 +15,12 @@ Again, in Scrall, we might see:
 Here we may have typed Position as GPS Coordinate. On GPS Coordinate we define an operator named `subtract(Position)`.  It takes one un-named Parameter and is associated with a function that computes the distance to that other waypoint.
 
 By overriding the subtract operator with distance computations, we are able to interpret the minus sign as a type specific operator invocation.
+
+### Identifiers
+1. Position + Operator + Type
+
+### Attributes
+
+#### Position
+
+**Type:** Operand Position -> Ordinal
