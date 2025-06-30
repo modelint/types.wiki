@@ -10,10 +10,15 @@ But you can initialize a type with certain operations. Consider the `Nominal` us
 
 We can define a User Type based on Nominal like this:
 
-Nominal
+Lane ID
 
-    Prefix: L
+    Nominal(L)
+
+Nominal
     ID :: Integer(1,max)
+
+
+Here we see that the Nominal 
 
 ### Identifiers
 1. Name + Type
