@@ -13,7 +13,7 @@ We can define a User Type based on Nominal like this:
 Nominal
 
     Prefix: L
-    ID :: Integer(1,maxint)
+    ID :: Integer(1,max)
 
 ### Identifiers
 1. Name + Type
