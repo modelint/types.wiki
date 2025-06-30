@@ -23,4 +23,4 @@ By overriding the subtract operator with distance computations, we are able to i
 
 #### Position
 
-**Type:** Operand Position -> Ordinal
+**Type:** Ordinal("Operand")
