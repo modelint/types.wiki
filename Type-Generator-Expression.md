@@ -1,1 +1,1 @@
-By applying a constraint to Type, 
+By applying a constraint to Type, we define a new Type
