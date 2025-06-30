@@ -4,6 +4,17 @@ The Integer type, for example, supports a variety of math and comparison operato
 
 A User Type like Counter based on Integer, might exclude the math and comparison operators while adding reset, increment, and decrement operators.
 
+We generally think of an operator manipulating whatever the value conforming to a type.
+
+But you can initialize a type with certain operations. Consider the `Nominal` user type.
+
+We can define a User Type based on Nominal like this:
+
+Nominal
+
+    Prefix: L
+    ID :: Integer(1,maxint)
+
 ### Identifiers
 1. Name + Type
 
