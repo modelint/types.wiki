@@ -24,3 +24,16 @@ And then we could redefine Cell as follows:
       Col :: Natural Number
 
 In the new definition of Cell we don't further constrain the Component Types.
+
+What's the difference, then, between a Value Subset and a Type?
+
+A Type specifies both a set of assignable values and a set of Operators, while a Value Subset
+is simply a subset (possibly not a proper subset) of a selected Type.  In other words, a Value Subset
+does not specify any Operator modifications.
+
+### Identifiers
+1. Component + User type
+
+### Attributes
+
+No non-referential attributes.
