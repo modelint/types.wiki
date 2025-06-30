@@ -15,7 +15,7 @@ We can do this by defining Component in our Tail Number type that constrains the
 
 #### Category
 
-**Type:** Symbolic( general, domain )
+**Type:** General_Domain :: Symbolic( general, domain )
 
 
 
