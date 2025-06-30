@@ -1,0 +1,1 @@
+A Type defines both a set of assignable values and a set of operators that may be applied to those values.
