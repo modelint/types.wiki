@@ -4,12 +4,12 @@ But you can initialize a type with certain operations. Consider the `Nominal` us
 
 We can define a User Type based on Nominal like this:
 
-Lane ID
+    Lane ID
 
-    Nominal(Prefix: 'L')
+      Nominal(Prefix: 'L')
 
-Nominal
-    ID :: Integer(From: 1)
+    Nominal
+      ID :: Integer(From: 1)
 
 
 Here we see that the Nominal 
