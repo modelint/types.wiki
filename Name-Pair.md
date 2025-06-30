@@ -21,11 +21,11 @@ The Direction type has two values that can be toggled.
 
 A symbolic single word, all lower case name.
 
-**Type:** Symbol Name -> Name LA25
+**Type:** Symbol Name -> Name LcA25
 
 #### True symbol
 
 A symbolic single word, all lower case name.
 
 
-**Type:** Symbol Name -> Name LA25
+**Type:** Symbol Name -> Name LcA25
