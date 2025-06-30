@@ -15,7 +15,7 @@
 
 #### Classes
 + [[Symbol]]
-+ [[Type Generator Expression]]
++ [[Constraint]]
 + [[Symbol Set]]
 + [[Rule]]
 + [[String Constraint]]
