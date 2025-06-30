@@ -6,4 +6,4 @@ If we use the Base Type `String` to describe a tail number, our model would be m
 
 We would instead like to constrain the Base Type to define a more accurate `Tail Number` type.
 
-We can do this by defining Component in our Tail Number type that constrains the `String` Base Type with a regular expression that permits only legal tail number values.
+We can do this by defining Component in our Tail Number type that constrains the `String` Base Type with a regular expression permitting only legal tail number values.
