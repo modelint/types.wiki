@@ -10,6 +10,6 @@ Let's say that we want to compute the distance between two `Waypoints`.
 
 Again, in Scrall, we might see:
 
-    waypointA.Position.distance(waypointB.Position)
+    distance = Position - destination.Position
 
 Here we may have typed Position as GPS Coordinate. On GPS Coordinate we define an operator named `distance(Position)`.  It takes one un-named Parameter and is associated with a function that computes the distance to that other waypoint.
