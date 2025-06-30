@@ -19,6 +19,12 @@ Inclusive or exclusive minimum value.
 
 **Type:** Inclusive_Exclusive -> Boolean("inclusive", "exclusive")
 
+#### Max
+
+The maximum value of the subrange.
+
+**Type:** Integer
+
 #### Max inclusive
 
 Inclusive or exclusive maximum value.
