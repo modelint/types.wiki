@@ -17,7 +17,7 @@
 + [[Symbol]]
 + [[Constraint]]
 + [[Symbol Set]]
-+ [[Rule]]
++ [[General Rule]]
 + [[String Constraint]]
 + [[Integer Range]]
 + [[Rational Range]]
