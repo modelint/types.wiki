@@ -8,3 +8,5 @@ A computing platform, typically some programming language such as Python, Rust, 
 #### Name
 
 Typically the name of a programming language or some variation for a particular computing platform.
+
+**Type:** Platform Name -> Name
