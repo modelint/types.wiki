@@ -22,6 +22,7 @@
 + [[Inheritance]]
 + [[Integer Range]]
 + [[Name Pair]]
++ [[Operand]]
 + [[Operator]]
 + [[Operator Exclusion]]
 + [[Parameter]]
