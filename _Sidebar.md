@@ -15,6 +15,7 @@
 
 #### Classes
 + [[Base Type]]
++ [[Boolean Symbol Pair]]
 + [[Component]]
 + [[Constraint]]
 + [[General Rule]]
@@ -22,7 +23,6 @@
 + [[Inheritance]]
 + [[Integer Range]]
 + [[Integer Subrange]]
-+ [[Name Pair]]
 + [[Operand]]
 + [[Operator]]
 + [[Operator Exclusion]]
