@@ -12,6 +12,6 @@ Again, in Scrall, we might see:
 
     distance = Position - destination.Position
 
-Here we may have typed Position as GPS Coordinate. On GPS Coordinate we define an operator named `distance(Position)`.  It takes one un-named Parameter and is associated with a function that computes the distance to that other waypoint.
+Here we may have typed Position as GPS Coordinate. On GPS Coordinate we define an operator named `subtract(Position)`.  It takes one un-named Parameter and is associated with a function that computes the distance to that other waypoint.
 
-By overriding the add and subtract operators with distance computations, we are able to interpret the minus sign as a type specific operator invocation.
+By overriding the subtract operator with distance computations, we are able to interpret the minus sign as a type specific operator invocation.
