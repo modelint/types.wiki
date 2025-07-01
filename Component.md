@@ -25,8 +25,3 @@ Here we define `Point` as having `x` and `y` Components each constrained to be a
 ### Attributes
 
 No non-referential attributes.
-
-#### Name
-
-**Type:** X, based on String
-
