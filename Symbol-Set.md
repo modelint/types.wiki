@@ -9,19 +9,15 @@ we narrow it down by enumerating the set of assignalbe Symbols.
 
 To define colors of a traffic signal we could do this:
 
-Signal :: Symbol Set( 'red', 'yellow', 'green' )
+Signal
 
+   value :: Symbol Set( 'red', 'yellow', 'green' )
 
-
-
+Here we have a single component named "value" that constrains the Symbol Set Base Type to a set that holds only the enumerated color names.
 
 ### Identifiers
-1. ID
+1. Component + User type
 
 ### Attributes
 
 No non-referential attributes.
-
-#### Name
-
-**Type:** X, based on String
