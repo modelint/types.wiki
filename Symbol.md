@@ -7,4 +7,4 @@ The name of a Symbol associated with a Symbol Set.  You can think of it in imple
 
 #### Name
 
-**Type:** Symbol Name -> String
+**Type:** Symbol Name -> Name AN25
