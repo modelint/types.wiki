@@ -20,7 +20,7 @@ Here we define `Point` as having `x` and `y` Components each constrained to be a
 
 
 ### Identifiers
-1. Name + Container
+1. Name + User type
 
 ### Attributes
 
